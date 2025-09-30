@@ -24,3 +24,43 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Mejoras de contraste */
+.text-gray-600 {
+  color: #374151 !important;
+}
+
+.text-gray-700 {
+  color: #1f2937 !important;
+}
+
+.text-gray-800 {
+  color: #111827 !important;
+}
+
+.text-gray-400 {
+  color: #6b7280 !important;
+}
+
+/* Mejorar legibilidad en elementos pequeños */
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+}
+
+/* Mejorar contraste en inputs y botones */
+button {
+  font-weight: 500;
+}
+
+/* Animaciones suaves */
+* {
+  transition: color 0.2s ease;
+}
